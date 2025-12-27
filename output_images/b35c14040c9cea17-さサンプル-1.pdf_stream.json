@@ -1,0 +1,3071 @@
+[
+  {
+    "bbox_px": [
+      325,
+      230,
+      1134,
+      313
+    ],
+    "content": "健康づくりの目標を設定",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 0,
+    "id": 0,
+    "order_in_section": 0,
+    "page": 1,
+    "polygon_px": [
+      325,
+      230,
+      1134,
+      233,
+      1133,
+      313,
+      325,
+      311
+    ],
+    "role": "title",
+    "section_path": "0",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:1|bbox:325,230,1134,313",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      319,
+      383,
+      1604,
+      447
+    ],
+    "content": "6つの生活習慣、7つの疾病、6つのライフステージ",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 1,
+    "id": 1,
+    "order_in_section": 0,
+    "page": 1,
+    "polygon_px": [
+      319,
+      383,
+      1604,
+      383,
+      1604,
+      446,
+      319,
+      447
+    ],
+    "role": "sectionHeading",
+    "section_path": "0/1",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:1|bbox:319,383,1604,447",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      295,
+      502,
+      2186,
+      694
+    ],
+    "content": "健康づくり指針では、「栄養·食生活」「運動·身体活動」「休養·こころの健康」「歯の健康」「たばこ」「飲酒」といった6 つの生活習慣と、それらの生活習慣の改善が疾病の予防に密接に関係する「循環器疾患」「糖尿病」「高脂血症」「肥満·やせ」「が ん」「骨粗しょう症」「歯周病」の7疾病について、実践目標等を設定しました。2010 年度を目標年度とする数値目標につい ては 、\u003c 個人\u003eレベルのものと、個人や関係機関の努力によって達成を目指すく府\u003eレベルのものがあります。",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 2,
+    "id": 2,
+    "order_in_section": 1,
+    "page": 1,
+    "polygon_px": [
+      295,
+      502,
+      2186,
+      502,
+      2186,
+      694,
+      295,
+      694
+    ],
+    "section_path": "0/1",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:1|bbox:295,502,2186,694",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      292,
+      702,
+      2183,
+      844
+    ],
+    "content": "さらに、生活習慣は乳幼児期からの日々の生活の中で形成されていきます。自らの生活習慣を考えるに当たっては、生涯を 大きく「乳幼児期」「少年期」「青年期」「壮年前期」「壮年後期」「高年期」に分け、それぞれのライフステージで特に課題とさ れている生活習慣や注意すべき事項を掲げています。",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 3,
+    "id": 3,
+    "order_in_section": 2,
+    "page": 1,
+    "polygon_px": [
+      292,
+      702,
+      2183,
+      703,
+      2183,
+      844,
+      292,
+      844
+    ],
+    "section_path": "0/1",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:1|bbox:292,702,2183,844",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      440,
+      912,
+      2091,
+      3272
+    ],
+    "content": null,
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 4,
+    "id": 0,
+    "order_in_section": 3,
+    "page": 1,
+    "polygon_px": [
+      441,
+      912,
+      2091,
+      913,
+      2090,
+      3272,
+      440,
+      3271
+    ],
+    "section_path": "0/1",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:1|bbox:440,912,2091,3272",
+    "type": "figure"
+  },
+  {
+    "bbox_px": [
+      286,
+      224,
+      969,
+      353
+    ],
+    "content": "栄養· 食生活",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 5,
+    "id": 1,
+    "order_in_section": 0,
+    "page": 2,
+    "polygon_px": [
+      286,
+      226,
+      969,
+      224,
+      969,
+      350,
+      286,
+      353
+    ],
+    "role": "title",
+    "section_path": "0",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:2|bbox:286,224,969,353",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      1091,
+      234,
+      2182,
+      354
+    ],
+    "content": "栄養は不足しても過剰になっても人体に影響を与え、疾患が生じる原因になります。 特に生活習慣病予防の観点から、栄養·食生活に関する正しい知識を身につけ、質·量 ともにバランスのとれた食生活をすることが必要です。",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 6,
+    "id": 2,
+    "order_in_section": 1,
+    "page": 2,
+    "polygon_px": [
+      1091,
+      234,
+      2182,
+      234,
+      2182,
+      354,
+      1091,
+      354
+    ],
+    "section_path": "0",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:2|bbox:1091,234,2182,354",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      285,
+      450,
+      1697,
+      556
+    ],
+    "content": "スローガン 「健康的な食生活をしよう」",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 7,
+    "id": 3,
+    "order_in_section": 0,
+    "page": 2,
+    "polygon_px": [
+      285,
+      450,
+      1697,
+      454,
+      1697,
+      556,
+      285,
+      553
+    ],
+    "role": "sectionHeading",
+    "section_path": "0/1",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:2|bbox:285,450,1697,556",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      584,
+      666,
+      939,
+      722
+    ],
+    "content": "実 践 目 標",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 8,
+    "id": 4,
+    "order_in_section": 0,
+    "page": 2,
+    "polygon_px": [
+      584,
+      666,
+      939,
+      666,
+      938,
+      722,
+      584,
+      722
+    ],
+    "role": "sectionHeading",
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:2|bbox:584,666,939,722",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      336,
+      778,
+      1141,
+      826
+    ],
+    "content": "●1日1食は家族や仲間と楽しく食事をしよう",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 9,
+    "id": 5,
+    "order_in_section": 1,
+    "page": 2,
+    "polygon_px": [
+      336,
+      780,
+      1141,
+      778,
+      1141,
+      824,
+      336,
+      826
+    ],
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:2|bbox:336,778,1141,826",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      338,
+      837,
+      1053,
+      884
+    ],
+    "content": "●朝食の必要性を理解し、必ず食べよう",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 10,
+    "id": 6,
+    "order_in_section": 2,
+    "page": 2,
+    "polygon_px": [
+      338,
+      837,
+      1053,
+      837,
+      1053,
+      883,
+      338,
+      884
+    ],
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:2|bbox:338,837,1053,884",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      338,
+      895,
+      1084,
+      942
+    ],
+    "content": "●食事の選び方、食べ方に心配りをしよう",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 11,
+    "id": 7,
+    "order_in_section": 3,
+    "page": 2,
+    "polygon_px": [
+      338,
+      896,
+      1084,
+      895,
+      1084,
+      941,
+      338,
+      942
+    ],
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:2|bbox:338,895,1084,942",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      384,
+      948,
+      952,
+      987
+    ],
+    "content": "·毎日同じものばかりを食べていないか",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 12,
+    "id": 8,
+    "order_in_section": 4,
+    "page": 2,
+    "polygon_px": [
+      384,
+      949,
+      952,
+      948,
+      952,
+      985,
+      384,
+      987
+    ],
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:2|bbox:384,948,952,987",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      384,
+      989,
+      914,
+      1026
+    ],
+    "content": "·野菜のメニューを取り入れているか",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 13,
+    "id": 9,
+    "order_in_section": 5,
+    "page": 2,
+    "polygon_px": [
+      384,
+      990,
+      914,
+      989,
+      914,
+      1025,
+      384,
+      1026
+    ],
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:2|bbox:384,989,914,1026",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      385,
+      1029,
+      861,
+      1066
+    ],
+    "content": "·昼食を簡単に済ませていないか",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 14,
+    "id": 10,
+    "order_in_section": 6,
+    "page": 2,
+    "polygon_px": [
+      385,
+      1029,
+      861,
+      1029,
+      861,
+      1066,
+      385,
+      1066
+    ],
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:2|bbox:385,1029,861,1066",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      385,
+      1068,
+      727,
+      1105
+    ],
+    "content": "·薄味を心掛けているか",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 15,
+    "id": 11,
+    "order_in_section": 7,
+    "page": 2,
+    "polygon_px": [
+      385,
+      1069,
+      727,
+      1068,
+      727,
+      1104,
+      385,
+      1105
+    ],
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:2|bbox:385,1068,727,1105",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      384,
+      1106,
+      1158,
+      1184
+    ],
+    "content": "·簡便食品(インスタント食品や加工食品)の使い方を 工夫しているか",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 16,
+    "id": 12,
+    "order_in_section": 8,
+    "page": 2,
+    "polygon_px": [
+      384,
+      1108,
+      1157,
+      1106,
+      1158,
+      1182,
+      384,
+      1184
+    ],
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:2|bbox:384,1106,1158,1184",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      1329,
+      640,
+      2080,
+      1225
+    ],
+    "content": null,
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 17,
+    "id": 1,
+    "order_in_section": 9,
+    "page": 2,
+    "polygon_px": [
+      1329,
+      641,
+      2079,
+      640,
+      2080,
+      1225,
+      1329,
+      1225
+    ],
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:2|bbox:1329,640,2080,1225",
+    "type": "figure"
+  },
+  {
+    "bbox_px": [
+      312,
+      1369,
+      634,
+      1420
+    ],
+    "content": "共に目指す目標",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 18,
+    "id": 13,
+    "order_in_section": 0,
+    "page": 2,
+    "polygon_px": [
+      312,
+      1369,
+      634,
+      1369,
+      634,
+      1419,
+      312,
+      1420
+    ],
+    "role": "sectionHeading",
+    "section_path": "0/3",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:2|bbox:312,1369,634,1420",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      284,
+      1426,
+      2183,
+      2020
+    ],
+    "content": null,
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 19,
+    "id": 0,
+    "order_in_section": 1,
+    "page": 2,
+    "polygon_px": [
+      284,
+      1426,
+      2183,
+      1426,
+      2183,
+      2020,
+      284,
+      2020
+    ],
+    "section_path": "0/3",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:2|bbox:284,1426,2183,2020",
+    "type": "table"
+  },
+  {
+    "bbox_px": [
+      286,
+      2021,
+      2184,
+      2408
+    ],
+    "content": null,
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 20,
+    "id": 1,
+    "order_in_section": 2,
+    "page": 2,
+    "polygon_px": [
+      286,
+      2021,
+      2184,
+      2021,
+      2184,
+      2408,
+      286,
+      2408
+    ],
+    "section_path": "0/3",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:2|bbox:286,2021,2184,2408",
+    "type": "table"
+  },
+  {
+    "bbox_px": [
+      292,
+      2427,
+      669,
+      2471
+    ],
+    "content": "○外食栄養成分表示店",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 21,
+    "id": 77,
+    "order_in_section": 3,
+    "page": 2,
+    "polygon_px": [
+      292,
+      2428,
+      669,
+      2427,
+      669,
+      2470,
+      292,
+      2471
+    ],
+    "section_path": "0/3",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:2|bbox:292,2427,669,2471",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      1334,
+      2443,
+      1361,
+      2459
+    ],
+    "content": "ㅡ",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 22,
+    "id": 78,
+    "order_in_section": 4,
+    "page": 2,
+    "polygon_px": [
+      1334,
+      2443,
+      1361,
+      2443,
+      1361,
+      2459,
+      1334,
+      2458
+    ],
+    "section_path": "0/3",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:2|bbox:1334,2443,1361,2459",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      1731,
+      2421,
+      2098,
+      2467
+    ],
+    "content": "(増加方向で今後設定)",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 23,
+    "id": 79,
+    "order_in_section": 5,
+    "page": 2,
+    "polygon_px": [
+      1731,
+      2421,
+      2098,
+      2422,
+      2098,
+      2467,
+      1731,
+      2466
+    ],
+    "section_path": "0/3",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:2|bbox:1731,2421,2098,2467",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      293,
+      2485,
+      890,
+      2528
+    ],
+    "content": "○栄養成分表示を利用する者の割合",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 24,
+    "id": 80,
+    "order_in_section": 6,
+    "page": 2,
+    "polygon_px": [
+      293,
+      2485,
+      890,
+      2486,
+      890,
+      2528,
+      293,
+      2528
+    ],
+    "section_path": "0/3",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:2|bbox:293,2485,890,2528",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      1334,
+      2500,
+      1362,
+      2515
+    ],
+    "content": "ㅡ",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 25,
+    "id": 81,
+    "order_in_section": 7,
+    "page": 2,
+    "polygon_px": [
+      1335,
+      2500,
+      1362,
+      2500,
+      1362,
+      2515,
+      1334,
+      2514
+    ],
+    "section_path": "0/3",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:2|bbox:1334,2500,1362,2515",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      1732,
+      2482,
+      1747,
+      2523
+    ],
+    "content": "(",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 26,
+    "id": 82,
+    "order_in_section": 8,
+    "page": 2,
+    "polygon_px": [
+      1732,
+      2482,
+      1747,
+      2482,
+      1747,
+      2523,
+      1732,
+      2523
+    ],
+    "section_path": "0/3",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:2|bbox:1732,2482,1747,2523",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      1895,
+      2481,
+      2097,
+      2523
+    ],
+    "content": "ハ )",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 27,
+    "id": 83,
+    "order_in_section": 9,
+    "page": 2,
+    "polygon_px": [
+      1895,
+      2481,
+      2097,
+      2482,
+      2097,
+      2523,
+      1895,
+      2522
+    ],
+    "section_path": "0/3",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:2|bbox:1895,2481,2097,2523",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      295,
+      2562,
+      965,
+      3229
+    ],
+    "content": null,
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 28,
+    "id": 2,
+    "order_in_section": 10,
+    "page": 2,
+    "polygon_px": [
+      295,
+      2562,
+      964,
+      2562,
+      965,
+      3229,
+      295,
+      3229
+    ],
+    "section_path": "0/3",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:2|bbox:295,2562,965,3229",
+    "type": "figure"
+  },
+  {
+    "bbox_px": [
+      1037,
+      2614,
+      1405,
+      2656
+    ],
+    "content": "朝食毎日喫食者の割合",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 29,
+    "id": 84,
+    "order_in_section": 11,
+    "page": 2,
+    "polygon_px": [
+      1037,
+      2614,
+      1405,
+      2614,
+      1405,
+      2656,
+      1037,
+      2656
+    ],
+    "section_path": "0/3",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:2|bbox:1037,2614,1405,2656",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      1021,
+      2687,
+      2186,
+      3276
+    ],
+    "content": null,
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 30,
+    "id": 3,
+    "order_in_section": 12,
+    "page": 2,
+    "polygon_px": [
+      1021,
+      2687,
+      2186,
+      2687,
+      2186,
+      3276,
+      1021,
+      3275
+    ],
+    "section_path": "0/3",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:2|bbox:1021,2687,2186,3276",
+    "type": "figure"
+  },
+  {
+    "bbox_px": [
+      285,
+      225,
+      1087,
+      352
+    ],
+    "content": "運動· 身体活動",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 31,
+    "id": 1,
+    "order_in_section": 0,
+    "page": 3,
+    "polygon_px": [
+      285,
+      225,
+      1087,
+      225,
+      1087,
+      352,
+      285,
+      351
+    ],
+    "role": "title",
+    "section_path": "0",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:3|bbox:285,225,1087,352",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      1173,
+      233,
+      2186,
+      355
+    ],
+    "content": "適度な運動習慣は、肥満、動脈硬化、高血圧など生活習慣病の危険因子を低下させ、 脳卒中、心臓病や糖尿病などを予防するほか、気分をリフレッシュさせ、ストレス を解消し、循環器系、呼吸器系の生理機能を高めます。",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 32,
+    "id": 2,
+    "order_in_section": 1,
+    "page": 3,
+    "polygon_px": [
+      1173,
+      233,
+      2186,
+      233,
+      2186,
+      355,
+      1173,
+      355
+    ],
+    "section_path": "0",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:3|bbox:1173,233,2186,355",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      288,
+      452,
+      1686,
+      557
+    ],
+    "content": "スローガン「楽しくからだを動かそう」",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 33,
+    "id": 3,
+    "order_in_section": 0,
+    "page": 3,
+    "polygon_px": [
+      288,
+      452,
+      1686,
+      454,
+      1685,
+      557,
+      288,
+      555
+    ],
+    "role": "sectionHeading",
+    "section_path": "0/1",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:3|bbox:288,452,1686,557",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      559,
+      665,
+      914,
+      723
+    ],
+    "content": "実 践 目 標",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 34,
+    "id": 4,
+    "order_in_section": 0,
+    "page": 3,
+    "polygon_px": [
+      559,
+      665,
+      914,
+      665,
+      914,
+      723,
+      559,
+      723
+    ],
+    "role": "sectionHeading",
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:3|bbox:559,665,914,723",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      349,
+      779,
+      833,
+      827
+    ],
+    "content": "●運動の効果を理解しよう",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 35,
+    "id": 5,
+    "order_in_section": 1,
+    "page": 3,
+    "polygon_px": [
+      349,
+      780,
+      833,
+      779,
+      833,
+      826,
+      349,
+      827
+    ],
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:3|bbox:349,779,833,827",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      349,
+      836,
+      1044,
+      944
+    ],
+    "content": "●日常生活で意識的にからだを動かす ようにしよう(近くには歩いて行く)",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 36,
+    "id": 6,
+    "order_in_section": 2,
+    "page": 3,
+    "polygon_px": [
+      349,
+      837,
+      1043,
+      836,
+      1044,
+      943,
+      349,
+      944
+    ],
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:3|bbox:349,836,1044,944",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      350,
+      954,
+      1092,
+      1060
+    ],
+    "content": "●軽く汗ばむ程度の運動を1回15分以上、 週1回以上はしよう",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 37,
+    "id": 7,
+    "order_in_section": 3,
+    "page": 3,
+    "polygon_px": [
+      350,
+      955,
+      1092,
+      954,
+      1092,
+      1059,
+      350,
+      1060
+    ],
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:3|bbox:350,954,1092,1060",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      1320,
+      947,
+      1357,
+      1000
+    ],
+    "content": "7",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 38,
+    "id": 8,
+    "order_in_section": 4,
+    "page": 3,
+    "polygon_px": [
+      1320,
+      947,
+      1357,
+      947,
+      1357,
+      1000,
+      1320,
+      999
+    ],
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:3|bbox:1320,947,1357,1000",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      350,
+      1070,
+      973,
+      1119
+    ],
+    "content": "●あと10分間歩く時間を増やそう",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 39,
+    "id": 9,
+    "order_in_section": 5,
+    "page": 3,
+    "polygon_px": [
+      350,
+      1071,
+      973,
+      1070,
+      973,
+      1118,
+      350,
+      1119
+    ],
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:3|bbox:350,1070,973,1119",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      349,
+      1129,
+      1115,
+      1178
+    ],
+    "content": "●子どものころに運動習慣を身につけよう",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 40,
+    "id": 10,
+    "order_in_section": 6,
+    "page": 3,
+    "polygon_px": [
+      349,
+      1130,
+      1114,
+      1129,
+      1115,
+      1176,
+      349,
+      1178
+    ],
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:3|bbox:349,1129,1115,1178",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      357,
+      1188,
+      978,
+      1235
+    ],
+    "content": "●運動を通して仲間づくりをしよう",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 41,
+    "id": 11,
+    "order_in_section": 7,
+    "page": 3,
+    "polygon_px": [
+      357,
+      1189,
+      978,
+      1188,
+      978,
+      1234,
+      357,
+      1235
+    ],
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:3|bbox:357,1188,978,1235",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      1104,
+      1339,
+      1401,
+      1383
+    ],
+    "content": "運動習慣者の割合",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 42,
+    "id": 12,
+    "order_in_section": 8,
+    "page": 3,
+    "polygon_px": [
+      1104,
+      1339,
+      1401,
+      1339,
+      1401,
+      1383,
+      1104,
+      1383
+    ],
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:3|bbox:1104,1339,1401,1383",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      1073,
+      1394,
+      1110,
+      1433
+    ],
+    "content": "%",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 43,
+    "id": 13,
+    "order_in_section": 9,
+    "page": 3,
+    "polygon_px": [
+      1073,
+      1394,
+      1110,
+      1394,
+      1110,
+      1433,
+      1073,
+      1433
+    ],
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:3|bbox:1073,1394,1110,1433",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      1067,
+      1454,
+      1115,
+      1491
+    ],
+    "content": "45",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 44,
+    "id": 14,
+    "order_in_section": 10,
+    "page": 3,
+    "polygon_px": [
+      1067,
+      1454,
+      1115,
+      1454,
+      1115,
+      1491,
+      1067,
+      1491
+    ],
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:3|bbox:1067,1454,1115,1491",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      1227,
+      1456,
+      1279,
+      1489
+    ],
+    "content": "男性",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 45,
+    "id": 15,
+    "order_in_section": 11,
+    "page": 3,
+    "polygon_px": [
+      1227,
+      1456,
+      1279,
+      1456,
+      1279,
+      1489,
+      1227,
+      1489
+    ],
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:3|bbox:1227,1456,1279,1489",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      1917,
+      1438,
+      1970,
+      1467
+    ],
+    "content": "46.3",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 46,
+    "id": 16,
+    "order_in_section": 12,
+    "page": 3,
+    "polygon_px": [
+      1917,
+      1438,
+      1970,
+      1438,
+      1970,
+      1467,
+      1917,
+      1466
+    ],
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:3|bbox:1917,1438,1970,1467",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      2036,
+      1430,
+      2089,
+      1458
+    ],
+    "content": "47.2",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 47,
+    "id": 17,
+    "order_in_section": 13,
+    "page": 3,
+    "polygon_px": [
+      2036,
+      1430,
+      2089,
+      1431,
+      2089,
+      1458,
+      2036,
+      1457
+    ],
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:3|bbox:2036,1430,2089,1458",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      2086,
+      1474,
+      2140,
+      1502
+    ],
+    "content": "43.6",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 48,
+    "id": 18,
+    "order_in_section": 14,
+    "page": 3,
+    "polygon_px": [
+      2086,
+      1474,
+      2140,
+      1474,
+      2140,
+      1502,
+      2086,
+      1502
+    ],
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:3|bbox:2086,1474,2140,1502",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      1067,
+      1514,
+      1116,
+      1551
+    ],
+    "content": "40",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 49,
+    "id": 19,
+    "order_in_section": 15,
+    "page": 3,
+    "polygon_px": [
+      1067,
+      1514,
+      1116,
+      1514,
+      1115,
+      1551,
+      1067,
+      1551
+    ],
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:3|bbox:1067,1514,1116,1551",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      1226,
+      1496,
+      1280,
+      1528
+    ],
+    "content": "女性",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 50,
+    "id": 20,
+    "order_in_section": 16,
+    "page": 3,
+    "polygon_px": [
+      1226,
+      1496,
+      1280,
+      1496,
+      1280,
+      1528,
+      1226,
+      1528
+    ],
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:3|bbox:1226,1496,1280,1528",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      1067,
+      1575,
+      1115,
+      1614
+    ],
+    "content": "35",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 51,
+    "id": 21,
+    "order_in_section": 17,
+    "page": 3,
+    "polygon_px": [
+      1067,
+      1575,
+      1115,
+      1575,
+      1115,
+      1614,
+      1067,
+      1614
+    ],
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:3|bbox:1067,1575,1115,1614",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      1739,
+      1558,
+      1793,
+      1587
+    ],
+    "content": "36.2",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 52,
+    "id": 22,
+    "order_in_section": 18,
+    "page": 3,
+    "polygon_px": [
+      1739,
+      1558,
+      1793,
+      1558,
+      1793,
+      1587,
+      1739,
+      1587
+    ],
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:3|bbox:1739,1558,1793,1587",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      679,
+      1616,
+      698,
+      1643
+    ],
+    "content": "つ",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 53,
+    "id": 23,
+    "order_in_section": 19,
+    "page": 3,
+    "polygon_px": [
+      679,
+      1616,
+      698,
+      1617,
+      698,
+      1643,
+      679,
+      1643
+    ],
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:3|bbox:679,1616,698,1643",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      1168,
+      1597,
+      1221,
+      1628
+    ],
+    "content": "325",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 54,
+    "id": 24,
+    "order_in_section": 20,
+    "page": 3,
+    "polygon_px": [
+      1168,
+      1597,
+      1221,
+      1597,
+      1221,
+      1628,
+      1168,
+      1628
+    ],
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:3|bbox:1168,1597,1221,1628",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      1567,
+      1602,
+      1622,
+      1631
+    ],
+    "content": "325",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 55,
+    "id": 25,
+    "order_in_section": 21,
+    "page": 3,
+    "polygon_px": [
+      1567,
+      1602,
+      1622,
+      1602,
+      1622,
+      1631,
+      1567,
+      1631
+    ],
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:3|bbox:1567,1602,1622,1631",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      1067,
+      1633,
+      1116,
+      1672
+    ],
+    "content": "30",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 56,
+    "id": 26,
+    "order_in_section": 22,
+    "page": 3,
+    "polygon_px": [
+      1067,
+      1634,
+      1116,
+      1633,
+      1116,
+      1672,
+      1067,
+      1672
+    ],
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:3|bbox:1067,1633,1116,1672",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      1391,
+      1641,
+      1441,
+      1669
+    ],
+    "content": "29.1",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 57,
+    "id": 27,
+    "order_in_section": 23,
+    "page": 3,
+    "polygon_px": [
+      1391,
+      1641,
+      1441,
+      1641,
+      1441,
+      1669,
+      1391,
+      1669
+    ],
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:3|bbox:1391,1641,1441,1669",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      1688,
+      1652,
+      1744,
+      1680
+    ],
+    "content": "28.4",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 58,
+    "id": 28,
+    "order_in_section": 24,
+    "page": 3,
+    "polygon_px": [
+      1688,
+      1652,
+      1744,
+      1652,
+      1744,
+      1680,
+      1688,
+      1679
+    ],
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:3|bbox:1688,1652,1744,1680",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      1864,
+      1640,
+      1918,
+      1668
+    ],
+    "content": "29.5",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 59,
+    "id": 29,
+    "order_in_section": 25,
+    "page": 3,
+    "polygon_px": [
+      1864,
+      1640,
+      1918,
+      1640,
+      1918,
+      1668,
+      1864,
+      1668
+    ],
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:3|bbox:1864,1640,1918,1668",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      1067,
+      1692,
+      1115,
+      1731
+    ],
+    "content": "25",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 60,
+    "id": 30,
+    "order_in_section": 26,
+    "page": 3,
+    "polygon_px": [
+      1067,
+      1693,
+      1115,
+      1692,
+      1115,
+      1731,
+      1067,
+      1731
+    ],
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:3|bbox:1067,1692,1115,1731",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      1221,
+      1670,
+      1275,
+      1698
+    ],
+    "content": "26.4",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 61,
+    "id": 31,
+    "order_in_section": 27,
+    "page": 3,
+    "polygon_px": [
+      1221,
+      1670,
+      1275,
+      1670,
+      1275,
+      1698,
+      1221,
+      1698
+    ],
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:3|bbox:1221,1670,1275,1698",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      1517,
+      1685,
+      1573,
+      1714
+    ],
+    "content": "25.4",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 62,
+    "id": 32,
+    "order_in_section": 28,
+    "page": 3,
+    "polygon_px": [
+      1517,
+      1685,
+      1573,
+      1685,
+      1573,
+      1714,
+      1517,
+      1713
+    ],
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:3|bbox:1517,1685,1573,1714",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      1340,
+      1720,
+      1394,
+      1749
+    ],
+    "content": "223",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 63,
+    "id": 33,
+    "order_in_section": 29,
+    "page": 3,
+    "polygon_px": [
+      1341,
+      1720,
+      1394,
+      1720,
+      1394,
+      1749,
+      1340,
+      1749
+    ],
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:3|bbox:1340,1720,1394,1749",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      1067,
+      1752,
+      1116,
+      1790
+    ],
+    "content": "20",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 64,
+    "id": 34,
+    "order_in_section": 30,
+    "page": 3,
+    "polygon_px": [
+      1067,
+      1752,
+      1116,
+      1752,
+      1116,
+      1790,
+      1067,
+      1790
+    ],
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:3|bbox:1067,1752,1116,1790",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      1070,
+      1811,
+      1115,
+      1849
+    ],
+    "content": "15",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 65,
+    "id": 35,
+    "order_in_section": 31,
+    "page": 3,
+    "polygon_px": [
+      1070,
+      1811,
+      1115,
+      1811,
+      1115,
+      1849,
+      1070,
+      1849
+    ],
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:3|bbox:1070,1811,1115,1849",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      1071,
+      1873,
+      1115,
+      1910
+    ],
+    "content": "10",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 66,
+    "id": 36,
+    "order_in_section": 32,
+    "page": 3,
+    "polygon_px": [
+      1071,
+      1873,
+      1115,
+      1873,
+      1115,
+      1910,
+      1071,
+      1910
+    ],
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:3|bbox:1071,1873,1115,1910",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      1089,
+      1931,
+      1115,
+      1969
+    ],
+    "content": "5",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 67,
+    "id": 37,
+    "order_in_section": 33,
+    "page": 3,
+    "polygon_px": [
+      1089,
+      1931,
+      1115,
+      1931,
+      1115,
+      1969,
+      1089,
+      1969
+    ],
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:3|bbox:1089,1931,1115,1969",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      1089,
+      1990,
+      1115,
+      2026
+    ],
+    "content": "0",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 68,
+    "id": 38,
+    "order_in_section": 34,
+    "page": 3,
+    "polygon_px": [
+      1089,
+      1990,
+      1115,
+      1990,
+      1115,
+      2026,
+      1089,
+      2026
+    ],
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:3|bbox:1089,1990,1115,2026",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      1153,
+      2022,
+      1274,
+      2065
+    ],
+    "content": "20歳代",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 69,
+    "id": 39,
+    "order_in_section": 35,
+    "page": 3,
+    "polygon_px": [
+      1153,
+      2022,
+      1274,
+      2022,
+      1274,
+      2065,
+      1153,
+      2065
+    ],
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:3|bbox:1153,2022,1274,2065",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      1325,
+      2021,
+      1447,
+      2065
+    ],
+    "content": "30歳代",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 70,
+    "id": 40,
+    "order_in_section": 36,
+    "page": 3,
+    "polygon_px": [
+      1325,
+      2021,
+      1447,
+      2022,
+      1447,
+      2065,
+      1325,
+      2065
+    ],
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:3|bbox:1325,2021,1447,2065",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      1506,
+      2022,
+      1628,
+      2065
+    ],
+    "content": "40歳代",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 71,
+    "id": 41,
+    "order_in_section": 37,
+    "page": 3,
+    "polygon_px": [
+      1506,
+      2023,
+      1628,
+      2022,
+      1628,
+      2064,
+      1506,
+      2065
+    ],
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:3|bbox:1506,2022,1628,2065",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      1679,
+      2023,
+      1800,
+      2064
+    ],
+    "content": "50歳代",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 72,
+    "id": 42,
+    "order_in_section": 38,
+    "page": 3,
+    "polygon_px": [
+      1679,
+      2023,
+      1800,
+      2023,
+      1800,
+      2064,
+      1679,
+      2064
+    ],
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:3|bbox:1679,2023,1800,2064",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      1851,
+      2021,
+      2167,
+      2066
+    ],
+    "content": "60歳代 70歳以上",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 73,
+    "id": 43,
+    "order_in_section": 39,
+    "page": 3,
+    "polygon_px": [
+      1851,
+      2021,
+      2167,
+      2023,
+      2167,
+      2066,
+      1851,
+      2064
+    ],
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:3|bbox:1851,2021,2167,2066",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      1513,
+      2082,
+      2159,
+      2124
+    ],
+    "content": "「平成10年度 府民健康づくり·栄養調査」",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 74,
+    "id": 44,
+    "order_in_section": 40,
+    "page": 3,
+    "polygon_px": [
+      1513,
+      2082,
+      2159,
+      2082,
+      2159,
+      2124,
+      1513,
+      2123
+    ],
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:3|bbox:1513,2082,2159,2124",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      314,
+      2172,
+      636,
+      2225
+    ],
+    "content": "共に目指す目標",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 75,
+    "id": 45,
+    "order_in_section": 0,
+    "page": 3,
+    "polygon_px": [
+      314,
+      2172,
+      636,
+      2172,
+      636,
+      2225,
+      314,
+      2225
+    ],
+    "role": "sectionHeading",
+    "section_path": "0/3",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:3|bbox:314,2172,636,2225",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      287,
+      2228,
+      2186,
+      3273
+    ],
+    "content": null,
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 76,
+    "id": 0,
+    "order_in_section": 1,
+    "page": 3,
+    "polygon_px": [
+      288,
+      2228,
+      2186,
+      2229,
+      2185,
+      3273,
+      287,
+      3271
+    ],
+    "section_path": "0/3",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:3|bbox:287,2228,2186,3273",
+    "type": "table"
+  },
+  {
+    "bbox_px": [
+      286,
+      223,
+      1298,
+      354
+    ],
+    "content": "休養·こころの健康",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 77,
+    "id": 1,
+    "order_in_section": 0,
+    "page": 4,
+    "polygon_px": [
+      286,
+      223,
+      1298,
+      224,
+      1298,
+      354,
+      286,
+      353
+    ],
+    "role": "title",
+    "section_path": "0",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:4|bbox:286,223,1298,354",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      1327,
+      234,
+      2180,
+      354
+    ],
+    "content": "これまでの疲労の回復を中心にした「休む」休養から、ストレスの解消を 図り生きがいをつくることにより、自ら進んで身体的、精神的、社会的な 潜在機能を高める「養う」休養へと、休養の考え方も変わってきています。",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 78,
+    "id": 2,
+    "order_in_section": 1,
+    "page": 4,
+    "polygon_px": [
+      1327,
+      234,
+      2180,
+      234,
+      2180,
+      354,
+      1327,
+      354
+    ],
+    "section_path": "0",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:4|bbox:1327,234,2180,354",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      285,
+      452,
+      2179,
+      556
+    ],
+    "content": "スローガン 「余暇時間の充実で、こころも健康に」",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 79,
+    "id": 3,
+    "order_in_section": 0,
+    "page": 4,
+    "polygon_px": [
+      285,
+      452,
+      2179,
+      453,
+      2179,
+      556,
+      285,
+      555
+    ],
+    "role": "sectionHeading",
+    "section_path": "0/1",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:4|bbox:285,452,2179,556",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      612,
+      666,
+      966,
+      723
+    ],
+    "content": "実 践 目 標",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 80,
+    "id": 4,
+    "order_in_section": 0,
+    "page": 4,
+    "polygon_px": [
+      612,
+      666,
+      966,
+      666,
+      966,
+      723,
+      612,
+      723
+    ],
+    "role": "sectionHeading",
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:4|bbox:612,666,966,723",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      343,
+      772,
+      740,
+      819
+    ],
+    "content": "●余暇を充実させよう",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 81,
+    "id": 5,
+    "order_in_section": 1,
+    "page": 4,
+    "polygon_px": [
+      343,
+      774,
+      740,
+      772,
+      740,
+      818,
+      344,
+      819
+    ],
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:4|bbox:343,772,740,819",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      344,
+      835,
+      733,
+      881
+    ],
+    "content": "●生きがいをつくろう",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 82,
+    "id": 6,
+    "order_in_section": 2,
+    "page": 4,
+    "polygon_px": [
+      344,
+      836,
+      733,
+      835,
+      733,
+      880,
+      344,
+      881
+    ],
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:4|bbox:344,835,733,881",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      344,
+      896,
+      999,
+      944
+    ],
+    "content": "●十分な睡眠を取り、心身を休めよう",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 83,
+    "id": 7,
+    "order_in_section": 3,
+    "page": 4,
+    "polygon_px": [
+      344,
+      897,
+      999,
+      896,
+      999,
+      943,
+      344,
+      944
+    ],
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:4|bbox:344,896,999,944",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      343,
+      958,
+      1213,
+      1008
+    ],
+    "content": "●自分にあったストレス解消法を知り、実践しよう",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 84,
+    "id": 8,
+    "order_in_section": 4,
+    "page": 4,
+    "polygon_px": [
+      343,
+      961,
+      1213,
+      958,
+      1213,
+      1006,
+      343,
+      1008
+    ],
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:4|bbox:343,958,1213,1008",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      345,
+      1022,
+      1153,
+      1114
+    ],
+    "content": "●家族や身近な人のこころの変化に目を配り、 声かけをしよう",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 85,
+    "id": 9,
+    "order_in_section": 5,
+    "page": 4,
+    "polygon_px": [
+      345,
+      1022,
+      1153,
+      1022,
+      1153,
+      1114,
+      345,
+      1114
+    ],
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:4|bbox:345,1022,1153,1114",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      1360,
+      602,
+      2152,
+      1248
+    ],
+    "content": null,
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 86,
+    "id": 0,
+    "order_in_section": 6,
+    "page": 4,
+    "polygon_px": [
+      1360,
+      602,
+      2152,
+      602,
+      2152,
+      1248,
+      1360,
+      1248
+    ],
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:4|bbox:1360,602,2152,1248",
+    "type": "figure"
+  },
+  {
+    "bbox_px": [
+      313,
+      1269,
+      636,
+      1321
+    ],
+    "content": "共に目指す目標",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 87,
+    "id": 10,
+    "order_in_section": 0,
+    "page": 4,
+    "polygon_px": [
+      313,
+      1270,
+      636,
+      1269,
+      636,
+      1320,
+      313,
+      1321
+    ],
+    "role": "sectionHeading",
+    "section_path": "0/3",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:4|bbox:313,1269,636,1321",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      288,
+      1324,
+      2180,
+      1863
+    ],
+    "content": null,
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 88,
+    "id": 0,
+    "order_in_section": 1,
+    "page": 4,
+    "polygon_px": [
+      289,
+      1324,
+      2180,
+      1324,
+      2180,
+      1863,
+      288,
+      1862
+    ],
+    "section_path": "0/3",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:4|bbox:288,1324,2180,1863",
+    "type": "table"
+  },
+  {
+    "bbox_px": [
+      326,
+      1995,
+      700,
+      2039
+    ],
+    "content": "平日の自由時間の長さ",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 89,
+    "id": 39,
+    "order_in_section": 2,
+    "page": 4,
+    "polygon_px": [
+      326,
+      1996,
+      700,
+      1995,
+      700,
+      2038,
+      326,
+      2039
+    ],
+    "section_path": "0/3",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:4|bbox:326,1995,700,2039",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      324,
+      2100,
+      1172,
+      3230
+    ],
+    "content": null,
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 90,
+    "id": 1,
+    "order_in_section": 3,
+    "page": 4,
+    "polygon_px": [
+      324,
+      2100,
+      1172,
+      2101,
+      1172,
+      3230,
+      324,
+      3229
+    ],
+    "section_path": "0/3",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:4|bbox:324,2100,1172,3230",
+    "type": "figure"
+  },
+  {
+    "bbox_px": [
+      1352,
+      2101,
+      2153,
+      3129
+    ],
+    "content": null,
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 91,
+    "id": 2,
+    "order_in_section": 4,
+    "page": 4,
+    "polygon_px": [
+      1352,
+      2101,
+      2153,
+      2102,
+      2153,
+      3129,
+      1352,
+      3129
+    ],
+    "section_path": "0/3",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:4|bbox:1352,2101,2153,3129",
+    "type": "figure"
+  },
+  {
+    "bbox_px": [
+      1175,
+      3173,
+      1326,
+      3209
+    ],
+    "content": "2時間程度",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 92,
+    "id": 146,
+    "order_in_section": 5,
+    "page": 4,
+    "polygon_px": [
+      1175,
+      3173,
+      1326,
+      3173,
+      1326,
+      3209,
+      1175,
+      3209
+    ],
+    "section_path": "0/3",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:4|bbox:1175,3173,1326,3209",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      1420,
+      3174,
+      1571,
+      3209
+    ],
+    "content": "3時間程度",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 93,
+    "id": 147,
+    "order_in_section": 6,
+    "page": 4,
+    "polygon_px": [
+      1420,
+      3174,
+      1571,
+      3174,
+      1571,
+      3209,
+      1420,
+      3209
+    ],
+    "section_path": "0/3",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:4|bbox:1420,3174,1571,3209",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      1664,
+      3173,
+      1861,
+      3208
+    ],
+    "content": "ほとんどない",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 94,
+    "id": 148,
+    "order_in_section": 7,
+    "page": 4,
+    "polygon_px": [
+      1664,
+      3173,
+      1861,
+      3173,
+      1861,
+      3208,
+      1664,
+      3208
+    ],
+    "section_path": "0/3",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:4|bbox:1664,3173,1861,3208",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      1457,
+      3248,
+      2101,
+      3288
+    ],
+    "content": "「平成10年度 府民健康づくり·栄養調査」",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 95,
+    "id": 149,
+    "order_in_section": 8,
+    "page": 4,
+    "polygon_px": [
+      1457,
+      3248,
+      2101,
+      3249,
+      2101,
+      3288,
+      1457,
+      3287
+    ],
+    "section_path": "0/3",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:4|bbox:1457,3248,2101,3288",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      289,
+      225,
+      786,
+      352
+    ],
+    "content": "歯の健康",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 96,
+    "id": 1,
+    "order_in_section": 0,
+    "page": 5,
+    "polygon_px": [
+      290,
+      225,
+      786,
+      227,
+      786,
+      352,
+      289,
+      350
+    ],
+    "role": "title",
+    "section_path": "0",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:5|bbox:289,225,786,352",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      896,
+      188,
+      2186,
+      352
+    ],
+    "content": "「むし歯」と「歯周病」は、歯の喪失の主な原因です。これらは食生活や社会生活等に支障をきたし、ひ いては全身の健康に影響を与えます。生涯を通じて自分の歯で食べる楽しみを味わうため、これらの 疾患の予防に心掛け、80歳になっても自分の歯を20本以上保つという8020(ハチマル·ニイマル) の実現に向けた取組が求められています。",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 97,
+    "id": 2,
+    "order_in_section": 1,
+    "page": 5,
+    "polygon_px": [
+      896,
+      188,
+      2186,
+      188,
+      2186,
+      352,
+      896,
+      352
+    ],
+    "section_path": "0",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:5|bbox:896,188,2186,352",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      288,
+      410,
+      1907,
+      557
+    ],
+    "content": "ハチマル·ニイマル スローガン「歯の健診、受けて安心8020」",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 98,
+    "id": 3,
+    "order_in_section": 0,
+    "page": 5,
+    "polygon_px": [
+      288,
+      410,
+      1907,
+      413,
+      1906,
+      557,
+      288,
+      554
+    ],
+    "role": "sectionHeading",
+    "section_path": "0/1",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:5|bbox:288,410,1907,557",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      611,
+      666,
+      965,
+      723
+    ],
+    "content": "実 践 目 標",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 99,
+    "id": 4,
+    "order_in_section": 0,
+    "page": 5,
+    "polygon_px": [
+      611,
+      666,
+      965,
+      666,
+      965,
+      723,
+      611,
+      723
+    ],
+    "role": "sectionHeading",
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:5|bbox:611,666,965,723",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      375,
+      778,
+      1082,
+      828
+    ],
+    "content": "●毎食後、歯を磨く習慣を身につけよう",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 100,
+    "id": 5,
+    "order_in_section": 1,
+    "page": 5,
+    "polygon_px": [
+      375,
+      780,
+      1082,
+      778,
+      1082,
+      826,
+      376,
+      828
+    ],
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:5|bbox:375,778,1082,828",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      376,
+      837,
+      1208,
+      943
+    ],
+    "content": "●むし歯の予防にフッ素洗口やフッ化物入りの 歯磨剤を使用しよう",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 101,
+    "id": 6,
+    "order_in_section": 2,
+    "page": 5,
+    "polygon_px": [
+      376,
+      838,
+      1208,
+      837,
+      1208,
+      942,
+      376,
+      943
+    ],
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:5|bbox:376,837,1208,943",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      375,
+      955,
+      1228,
+      1061
+    ],
+    "content": "●歯間清掃補助用具(デンタルフロスや歯間ブラシ)を 使って歯と歯ぐきの手入れをしよう",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 102,
+    "id": 7,
+    "order_in_section": 3,
+    "page": 5,
+    "polygon_px": [
+      375,
+      956,
+      1228,
+      955,
+      1228,
+      1061,
+      376,
+      1061
+    ],
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:5|bbox:375,955,1228,1061",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      376,
+      1069,
+      1207,
+      1175
+    ],
+    "content": "●食事の際にはゆっくりとよくかむ習慣を身に つけよう",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 103,
+    "id": 8,
+    "order_in_section": 4,
+    "page": 5,
+    "polygon_px": [
+      376,
+      1071,
+      1207,
+      1069,
+      1207,
+      1173,
+      376,
+      1175
+    ],
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:5|bbox:376,1069,1207,1175",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      375,
+      1187,
+      818,
+      1236
+    ],
+    "content": "●間食の回数を減らそう",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 104,
+    "id": 9,
+    "order_in_section": 5,
+    "page": 5,
+    "polygon_px": [
+      375,
+      1189,
+      818,
+      1187,
+      818,
+      1234,
+      375,
+      1236
+    ],
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:5|bbox:375,1187,818,1236",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      375,
+      1245,
+      941,
+      1295
+    ],
+    "content": "●定期的に歯科健診を受けよう",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 105,
+    "id": 10,
+    "order_in_section": 6,
+    "page": 5,
+    "polygon_px": [
+      375,
+      1247,
+      941,
+      1245,
+      941,
+      1292,
+      375,
+      1295
+    ],
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:5|bbox:375,1245,941,1295",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      1359,
+      735,
+      2182,
+      1361
+    ],
+    "content": null,
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 106,
+    "id": 2,
+    "order_in_section": 7,
+    "page": 5,
+    "polygon_px": [
+      1359,
+      735,
+      2182,
+      735,
+      2182,
+      1361,
+      1360,
+      1361
+    ],
+    "section_path": "0/1/2",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:5|bbox:1359,735,2182,1361",
+    "type": "figure"
+  },
+  {
+    "bbox_px": [
+      314,
+      1532,
+      636,
+      1585
+    ],
+    "content": "共に目指す目標",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 107,
+    "id": 11,
+    "order_in_section": 0,
+    "page": 5,
+    "polygon_px": [
+      314,
+      1533,
+      636,
+      1532,
+      636,
+      1584,
+      314,
+      1585
+    ],
+    "role": "sectionHeading",
+    "section_path": "0/3",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:5|bbox:314,1532,636,1585",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      283,
+      1587,
+      2184,
+      2132
+    ],
+    "content": null,
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 108,
+    "id": 0,
+    "order_in_section": 1,
+    "page": 5,
+    "polygon_px": [
+      285,
+      1587,
+      2184,
+      1588,
+      2183,
+      2132,
+      283,
+      2130
+    ],
+    "section_path": "0/3",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:5|bbox:283,1587,2184,2132",
+    "type": "table"
+  },
+  {
+    "bbox_px": [
+      1861,
+      2134,
+      2184,
+      2172
+    ],
+    "content": "(*の値は、京都市を含む)",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 109,
+    "id": 38,
+    "order_in_section": 2,
+    "page": 5,
+    "polygon_px": [
+      1861,
+      2134,
+      2184,
+      2134,
+      2184,
+      2172,
+      1861,
+      2172
+    ],
+    "section_path": "0/3",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:5|bbox:1861,2134,2184,2172",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      835,
+      2285,
+      1492,
+      2329
+    ],
+    "content": "定期的に歯科健診を受けている者の割合",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 110,
+    "id": 39,
+    "order_in_section": 3,
+    "page": 5,
+    "polygon_px": [
+      835,
+      2285,
+      1492,
+      2285,
+      1492,
+      2329,
+      835,
+      2329
+    ],
+    "section_path": "0/3",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:5|bbox:835,2285,1492,2329",
+    "type": "paragraph"
+  },
+  {
+    "bbox_px": [
+      338,
+      2355,
+      2188,
+      3187
+    ],
+    "content": null,
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 111,
+    "id": 3,
+    "order_in_section": 4,
+    "page": 5,
+    "polygon_px": [
+      338,
+      2355,
+      2188,
+      2355,
+      2188,
+      3187,
+      338,
+      3187
+    ],
+    "section_path": "0/3",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:5|bbox:338,2355,2188,3187",
+    "type": "figure"
+  },
+  {
+    "bbox_px": [
+      1670,
+      3226,
+      2168,
+      3262
+    ],
+    "content": "「平成12年度 府民歯科保健実態調査」",
+    "doc_id": "b35c14040c9cea17-さサンプル-1.pdf",
+    "global_order": 112,
+    "id": 59,
+    "order_in_section": 5,
+    "page": 5,
+    "polygon_px": [
+      1670,
+      3226,
+      2168,
+      3227,
+      2168,
+      3262,
+      1670,
+      3261
+    ],
+    "section_path": "0/3",
+    "source_ref": "doc:b35c14040c9cea17-さサンプル-1.pdf|page:5|bbox:1670,3226,2168,3262",
+    "type": "paragraph"
+  }
+]
